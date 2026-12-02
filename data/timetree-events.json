@@ -25053,6 +25053,65 @@
       "_calendar_id": "setsuna"
     },
     {
+      "id": "3111943358491855534",
+      "public_calendar_id": 1000504002,
+      "public_calendar_label": {
+        "label_id": 5,
+        "public_calendar_id": 1000504002,
+        "name": "ライブ",
+        "color": 2171169,
+        "order": 2,
+        "updated_at": 1772261467216,
+        "created_at": 1739887373969
+      },
+      "title": "【NEXT FANFARE!!】🎤19:40~20:00📸20:50~21:50",
+      "headline": "",
+      "note": "【NEXT FANFARE!!】\n🗓 12月3日(木)\n\n📍Live Bar BK\n\n⏰ OPEN 19:00 / START 19:20\n\n🎤19:40〜20:00\n📸 20:50〜21:50\n\n🎫 予約 ¥1,300 / 当日 ¥2,300（+1D）\n\n🎟 予約URL\ntiget.net/events/543829\n\n📢 予約開始：12月2日(火) 12:30〜\n\n #永遠のセツナLIVE情報",
+      "link_url": "",
+      "overview": "",
+      "images": {
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/71de/2026-12-01/0-1796140556406.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/71de/2026-12-01/0-1796140556406.jpg"
+          }
+        ],
+        "overview": []
+      },
+      "videos": [],
+      "status": 1,
+      "color": 2171169,
+      "location_name": "",
+      "location_address": null,
+      "location_access": null,
+      "location_url": null,
+      "location_note": null,
+      "location_lat": null,
+      "location_lon": null,
+      "all_day": true,
+      "start_at": 1796256000000,
+      "end_at": 1796256000000,
+      "start_timezone": "UTC",
+      "end_timezone": "UTC",
+      "recurrences": null,
+      "until_at": 1796342399000,
+      "region_timezone": "Asia/Tokyo",
+      "period_closed": null,
+      "period_note": null,
+      "url": "https://timetr.ee/p/setsuna/3111943358491855534",
+      "attachment": {},
+      "parent_id": "",
+      "publish_at": 1796140556888,
+      "display_updated_at": 1796140556888,
+      "updated_at": 1796140556889,
+      "created_at": 1796140556889,
+      "interest_count": 0,
+      "public_calendar_hashtags": [],
+      "campaign": null,
+      "_group": "永遠のセツナ",
+      "_calendar_id": "setsuna"
+    },
+    {
       "id": "3097971964263467843",
       "public_calendar_id": 1000504002,
       "public_calendar_label": {
@@ -25120,7 +25179,7 @@
       },
       "title": "【ELLA 生誕祭2026 】🎂❤️",
       "headline": "",
-      "note": "🚨🔥重要LIVE🔥🚨\n\n＼＼ 【ELLA 生誕祭2026 】🎂❤️／／\n\n🗓12月9日(水)\n📍心斎橋SUNHALL\n🎫 優先 ¥2,000 / 一般 ¥500（各+1D）\n🔗 tiget.net/events/537649\n▶️11日20:00より~チケ発\n\n🎁エターナルスタンプ🎁\n優先お目当て…3ポイント‼️\n一般お目当て…2ポイント‼️\n\n #永遠のセツナLIVE情報",
+      "note": "🚨🔥重要LIVE🔥🚨\n\n＼＼ 【ELLA 生誕祭2026 】🎂❤️／／\n\n🗓12月9日(水)\n📍心斎橋SUNHALL\n🎫 優先 ¥2,000 / 一般 ¥500（各+1D）\n🔗 tiget.net/events/537649\n▶️11日20:00より~チケ発\n\n＼＼タイムテーブル🪄︎︎✨／／\n\n🎤20:00-20:30 \n📸20:35-21:45\n\nセツナとして初めてのELLA生誕祭❤️\n是非お越しください^ >ᴗ<^\n\n #永遠のセツナLIVE情報 \n\n🎁エターナルスタンプ🎁\n優先お目当て…3ポイント‼️\n一般お目当て…2ポイント‼️\n\n #永遠のセツナLIVE情報",
       "link_url": "",
       "overview": "",
       "images": {
@@ -25155,9 +25214,9 @@
       "url": "https://timetr.ee/p/setsuna/3094365426999298292",
       "attachment": {},
       "parent_id": "",
-      "publish_at": 1794045104163,
-      "display_updated_at": 1794640634929,
-      "updated_at": 1794640634932,
+      "publish_at": 1796162400000,
+      "display_updated_at": 1796162400000,
+      "updated_at": 1796141294334,
       "created_at": 1794045104164,
       "interest_count": 0,
       "public_calendar_hashtags": [],
@@ -46535,7 +46594,7 @@
       "display_updated_at": 1794983581764,
       "updated_at": 1794983581779,
       "created_at": 1793791129918,
-      "interest_count": 0,
+      "interest_count": 1,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "&youth!",
@@ -46725,14 +46784,24 @@
         "updated_at": 1791946210754,
         "created_at": 1748759551166
       },
-      "title": "ライブ",
+      "title": "アメリカ村DROP 🎤12:05～12:20📸12:55～13:55",
       "headline": "",
       "note": "",
       "link_url": "",
       "overview": "",
       "images": {
-        "cover": [],
-        "overview": []
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/bb42/2026-12-01/0-1796132271349.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/bb42/2026-12-01/0-1796132271349.jpg"
+          }
+        ],
+        "overview": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/e38f/2026-12-01/0-1796132272079.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/e38f/2026-12-01/0-1796132272079.jpg"
+          }
+        ]
       },
       "videos": [],
       "status": 1,
@@ -46758,8 +46827,8 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1793791218095,
-      "display_updated_at": 1793791218095,
-      "updated_at": 1793791218096,
+      "display_updated_at": 1796132272568,
+      "updated_at": 1796132272570,
       "created_at": 1793791218096,
       "interest_count": 0,
       "public_calendar_hashtags": [],
@@ -65647,14 +65716,14 @@
       },
       "title": "【大阪】『アイドル好きで何がわるい』",
       "headline": "",
-      "note": "🗓12月2日(水)\n『アイドル好きで何がわるい』\n📍FANJ twice\n⏱OPEN 18:20/ START 18:40\n💰優先：¥2,000 (+1D)\n一般：¥0 (+1D)\n🎫 https://t-dv.com/IdolSukideNanigawarui1202\n➡️11/19 22:00〜 12/02 18:40\n\n🎤18:40〜19:00\n📸19:10〜20:10\n\n🩵お目当て特典🩵\n優先：お目当て券1枚+1P\n一般：1P\n\n#SerenadeLIVE情報",
+      "note": "🗓12月2日(水)\n『アイドル好きで何がわるい』\n📍FANJ twice\n⏱OPEN 18:20/ START 18:40\n💰優先：¥2,000 (+1D)\n一般：¥0 (+2D)\n🎫 https://t-dv.com/IdolSukideNanigawarui1202\n➡️11/19 22:00〜 12/02 18:40\n\n🎤19:00〜19:20\n📸19:30〜20:30\n\n🩵お目当て特典🩵\n優先：お目当て券1枚+1P\n一般：1P\n\n#SerenadeLIVE情報",
       "link_url": "",
       "overview": "",
       "images": {
         "cover": [
           {
-            "url": "https://attachments.timetreeapp.com/public_event/6370/2026-11-20/0-1795140813501.jpg",
-            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/6370/2026-11-20/0-1795140813501.jpg"
+            "url": "https://attachments.timetreeapp.com/public_event/5948/2026-12-02/0-1796178539060.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/5948/2026-12-02/0-1796178539060.jpg"
           }
         ],
         "overview": []
@@ -65683,8 +65752,8 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1792800452816,
-      "display_updated_at": 1795140813982,
-      "updated_at": 1795140813984,
+      "display_updated_at": 1796178745358,
+      "updated_at": 1796178745361,
       "created_at": 1792800452816,
       "interest_count": 0,
       "public_calendar_hashtags": [],
@@ -65696,26 +65765,31 @@
       "id": "3083924613220653055",
       "public_calendar_id": 1002727029,
       "public_calendar_label": {
-        "label_id": 10,
+        "label_id": 3,
         "public_calendar_id": 1002727029,
-        "name": "ライブ予定(未確定)",
-        "color": 11766748,
-        "order": 3,
-        "updated_at": 1783055743335,
+        "name": "解禁済み",
+        "color": 4698871,
+        "order": 1,
+        "updated_at": 1783055743311,
         "created_at": 1762145257427
       },
-      "title": "【大阪】ライブ予定",
+      "title": "【大阪】『NEXT FANFARE!!』",
       "headline": "",
-      "note": "",
+      "note": "🗓12月3日(木)\n『NEXT FANFARE!!』\n📍Live Bar BK\n⏱OPEN 19:00/ START 19:20\n💰予約：¥1,300\n当日：¥2,300 (+1D)\n🎫https://tiget.net/events/543829\n➡️12/2 12:30〜\n\n🎤20:00〜20:20\n📸20:50〜21:50\n\n🩵お目当て特典🩵\nお目当て券1枚+1P\n\n#SerenadeLIVE情報",
       "link_url": "",
       "overview": "",
       "images": {
-        "cover": [],
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/06a8/2026-12-01/0-1796155319795.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/06a8/2026-12-01/0-1796155319795.jpg"
+          }
+        ],
         "overview": []
       },
       "videos": [],
       "status": 1,
-      "color": 11766748,
+      "color": 4698871,
       "location_name": "",
       "location_address": null,
       "location_access": null,
@@ -65737,8 +65811,8 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1792800462170,
-      "display_updated_at": 1792800462170,
-      "updated_at": 1792800462171,
+      "display_updated_at": 1796155320261,
+      "updated_at": 1796155320264,
       "created_at": 1792800462171,
       "interest_count": 0,
       "public_calendar_hashtags": [],
@@ -65750,26 +65824,36 @@
       "id": "3083923650116179051",
       "public_calendar_id": 1002727029,
       "public_calendar_label": {
-        "label_id": 10,
+        "label_id": 3,
         "public_calendar_id": 1002727029,
-        "name": "ライブ予定(未確定)",
-        "color": 11766748,
-        "order": 3,
-        "updated_at": 1783055743335,
+        "name": "解禁済み",
+        "color": 4698871,
+        "order": 1,
+        "updated_at": 1783055743311,
         "created_at": 1762145257427
       },
-      "title": "【大阪】ライブ予定",
+      "title": "【大阪】『未来革命』",
       "headline": "",
-      "note": "",
+      "note": "🗓12月6日(日)\n『未来革命』\n📍心斎橋VARON\n⏱OPEN 8:00/ START 8:15\n💰優先：2,500\n一般：¥2,000 (+1D)\n🎫https://t-dv.com/MiraiKakumei1206\n➡️〜 12/6 8:15\n\nSerenade①\n🎤10:35〜10:50\n📸11:00〜12:00\n\n※2回出演予定(②出演時間確認中)\n\n🩵お目当て特典🩵\n優先：お目当て券1枚+1P\n一般：1P\n\n#SerenadeLIVE情報",
       "link_url": "",
       "overview": "",
       "images": {
-        "cover": [],
-        "overview": []
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/00a6/2026-12-01/0-1796114989905.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/00a6/2026-12-01/0-1796114989905.jpg"
+          }
+        ],
+        "overview": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/9d27/2026-12-01/0-1796114998475.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/9d27/2026-12-01/0-1796114998475.jpg"
+          }
+        ]
       },
       "videos": [],
       "status": 1,
-      "color": 11766748,
+      "color": 4698871,
       "location_name": "",
       "location_address": null,
       "location_access": null,
@@ -65791,8 +65875,8 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1792800347359,
-      "display_updated_at": 1792800347359,
-      "updated_at": 1792800347368,
+      "display_updated_at": 1796114999037,
+      "updated_at": 1796114999039,
       "created_at": 1792800347368,
       "interest_count": 0,
       "public_calendar_hashtags": [],
@@ -72681,7 +72765,7 @@
       "display_updated_at": 1796018588856,
       "updated_at": 1796018588858,
       "created_at": 1796018588858,
-      "interest_count": 0,
+      "interest_count": 1,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "MellBell",
@@ -72777,8 +72861,8 @@
         ],
         "overview": [
           {
-            "url": "https://attachments.timetreeapp.com/public_event/c0cc/2026-11-28/0-1795867264519.jpg",
-            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/c0cc/2026-11-28/0-1795867264519.jpg"
+            "url": "https://attachments.timetreeapp.com/public_event/8619/2026-12-01/0-1796095298665.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/8619/2026-12-01/0-1796095298665.jpg"
           }
         ]
       },
@@ -72806,8 +72890,8 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1792907187832,
-      "display_updated_at": 1795867265224,
-      "updated_at": 1795867265225,
+      "display_updated_at": 1796095299398,
+      "updated_at": 1796095299414,
       "created_at": 1792907187833,
       "interest_count": 0,
       "public_calendar_hashtags": [],
@@ -72874,6 +72958,60 @@
       "updated_at": 1795405120963,
       "created_at": 1791808413536,
       "interest_count": 1,
+      "public_calendar_hashtags": [],
+      "campaign": null,
+      "_group": "MellBell",
+      "_calendar_id": "mellbell_0719"
+    },
+    {
+      "id": "3111573450431496334",
+      "public_calendar_id": 1006291040,
+      "public_calendar_label": {
+        "label_id": 8,
+        "public_calendar_id": 1006291040,
+        "name": "",
+        "color": 16482167,
+        "order": 9,
+        "updated_at": 1784985580439,
+        "created_at": 1784303552628
+      },
+      "title": "ライブ予定🎀🔔",
+      "headline": "",
+      "note": "",
+      "link_url": "",
+      "overview": "",
+      "images": {
+        "cover": [],
+        "overview": []
+      },
+      "videos": [],
+      "status": 1,
+      "color": 16482167,
+      "location_name": "",
+      "location_address": null,
+      "location_access": null,
+      "location_url": null,
+      "location_note": null,
+      "location_lat": null,
+      "location_lon": null,
+      "all_day": true,
+      "start_at": 1797033600000,
+      "end_at": 1797033600000,
+      "start_timezone": "UTC",
+      "end_timezone": "UTC",
+      "recurrences": null,
+      "until_at": 1797119999000,
+      "region_timezone": "Asia/Tokyo",
+      "period_closed": null,
+      "period_note": null,
+      "url": "https://timetr.ee/p/mellbell_0719/3111573450431496334",
+      "attachment": {},
+      "parent_id": "",
+      "publish_at": 1796096460412,
+      "display_updated_at": 1796096460412,
+      "updated_at": 1796096460412,
+      "created_at": 1796096460412,
+      "interest_count": 0,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "MellBell",
@@ -73006,7 +73144,7 @@
       },
       "title": "『AURORA FES』",
       "headline": "",
-      "note": "『AURORA FES』\n\n2026年12月18日（金）\n📍ナンバーゲート\n\nOPEN 17:00 / START 17:20\n\n前方エリア 2,500円 / 一般 1,000円 / 当日 +1,000円（+1DRINK600円）\n\nhttps://tiget.net/events/537593\n11月11日（水）21:00より予約開始\n\nお目当て特典あり🎁⋆*",
+      "note": "『AURORA FES』\n\n2026年12月18日（金）\n📍ナンバーゲート\n\n🔔出演 / 20:15-20:30\n📸特典会 / 21:05-22:05\n\n前方エリア 2,500円 / 一般 1,000円 / 当日 +1,000円（+1DRINK600円）\ntiget.net/events/537591\n\nお目当て特典あり🎁⋆*",
       "link_url": "",
       "overview": "",
       "images": {
@@ -73042,8 +73180,8 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1794215496377,
-      "display_updated_at": 1794618332276,
-      "updated_at": 1794618332292,
+      "display_updated_at": 1796130336924,
+      "updated_at": 1796130336925,
       "created_at": 1794215496379,
       "interest_count": 0,
       "public_calendar_hashtags": [],
