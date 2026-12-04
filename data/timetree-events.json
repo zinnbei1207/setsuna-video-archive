@@ -25117,6 +25117,65 @@
       "_calendar_id": "setsuna"
     },
     {
+      "id": "3113250396622752084",
+      "public_calendar_id": 1000504002,
+      "public_calendar_label": {
+        "label_id": 5,
+        "public_calendar_id": 1000504002,
+        "name": "ライブ",
+        "color": 2171169,
+        "order": 2,
+        "updated_at": 1772261467216,
+        "created_at": 1739887373969
+      },
+      "title": "『IDOL CONTENT EXIPO 初の大阪遠征公演～後編～』🎤16:15~16:35📸16:40~17:35(A物販)",
+      "headline": "",
+      "note": "『IDOL CONTENT EXIPO 初の大阪遠征公演～後編～』 \n🗓 12月5日(土)\n📍 TSUTAYA EBISUBASHI\n\n🎤16:15~16:35\n📸16:40~17:35(A物販)\n\n🎫 前方 ¥3,000 / 一般 ¥2,500\n\n🎟 チケットはこちら⬇️\n①前方チケット→②一般チケット\nhttps://cloud-pass.jp/get/f491257f1bca0fcb7012af1e026488b61c7f5da70daba3211eeca0f7ce17e585\n\n#永遠のセツナLIVE情報",
+      "link_url": "",
+      "overview": "",
+      "images": {
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/cbb4/2026-12-03/0-1796297423515.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/cbb4/2026-12-03/0-1796297423515.jpg"
+          }
+        ],
+        "overview": []
+      },
+      "videos": [],
+      "status": 1,
+      "color": 2171169,
+      "location_name": "",
+      "location_address": null,
+      "location_access": null,
+      "location_url": null,
+      "location_note": null,
+      "location_lat": null,
+      "location_lon": null,
+      "all_day": true,
+      "start_at": 1796428800000,
+      "end_at": 1796428800000,
+      "start_timezone": "UTC",
+      "end_timezone": "UTC",
+      "recurrences": null,
+      "until_at": 1796515199000,
+      "region_timezone": "Asia/Tokyo",
+      "period_closed": null,
+      "period_note": null,
+      "url": "https://timetr.ee/p/setsuna/3113250396622752084",
+      "attachment": {},
+      "parent_id": "",
+      "publish_at": 1796296367975,
+      "display_updated_at": 1796297424118,
+      "updated_at": 1796297424121,
+      "created_at": 1796296367977,
+      "interest_count": 0,
+      "public_calendar_hashtags": [],
+      "campaign": null,
+      "_group": "永遠のセツナ",
+      "_calendar_id": "setsuna"
+    },
+    {
       "id": "3097971964263467843",
       "public_calendar_id": 1000504002,
       "public_calendar_label": {
@@ -25128,14 +25187,24 @@
         "updated_at": 1772261467291,
         "created_at": 1739887373969
       },
-      "title": "東京【未解禁】",
+      "title": "『SPARK2026 -秋葉原冬祭-』🎤 19:25〜19:40📸 19:50〜20:50(29番)",
       "headline": "",
-      "note": "",
+      "note": "＼＼初‼️東京遠征🗼／／\n🔥重要ライブ🔥\n\n『SPARK2026 -秋葉原冬祭-』\n🗓12月6日(日)\n\n🎤 19:25〜19:40\n📸 19:50〜20:50(29番)\n🎫 ticketdive.com/event/SPARK202…\nVIPチケット ¥15,000\n一般チケット¥4,000\n\n\n\nこの日は重要LIVEなのでエターナルポイントがお得です‼️🉐\n🎁優先お目当て▶️3スタンプ！\n🎁一般お目当て▶️2スタンプ！\n\n永遠のセツナ「エターナルスタンプ」始動✨\nStacaアプリでスタンプを貯めて豪華特典をGETしようっ！\n🔗‬⁩‬https://apps.apple.com/jp/app/staca-%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%97%E3%82%AB%E3%83%BC%E3%83%89%E4%BD%9C%E6%88%90-%E7%99%BA%E8%A1%8C/id1450262934\n\n⭐️10pt：メンバー集合サイン付きブロマイド\n⭐️20pt：推しからのメッセージカード\n⭐️30pt：永遠のヲタク認定カード\n\n 《登録手順》\n①アプリを取る\n②お客様として利用 \n③コードを打ち込む\n▶️760863362\n\n推しが分かるニックネームを使用してください🙇‍♀️",
       "link_url": "",
       "overview": "",
       "images": {
-        "cover": [],
-        "overview": []
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/3f7e/2026-12-03/0-1796303030887.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/3f7e/2026-12-03/0-1796303030887.jpg"
+          }
+        ],
+        "overview": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/c5fa/2026-12-03/0-1796303031727.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/c5fa/2026-12-03/0-1796303031727.jpg"
+          }
+        ]
       },
       "videos": [],
       "status": 1,
@@ -25161,10 +25230,69 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1794475036909,
-      "display_updated_at": 1794475036909,
-      "updated_at": 1794475036912,
+      "display_updated_at": 1796303180889,
+      "updated_at": 1796303180890,
       "created_at": 1794475036912,
       "interest_count": 1,
+      "public_calendar_hashtags": [],
+      "campaign": null,
+      "_group": "永遠のセツナ",
+      "_calendar_id": "setsuna"
+    },
+    {
+      "id": "3113265004888656346",
+      "public_calendar_id": 1000504002,
+      "public_calendar_label": {
+        "label_id": 3,
+        "public_calendar_id": 1000504002,
+        "name": "イベント",
+        "color": 4698871,
+        "order": 4,
+        "updated_at": 1772261467304,
+        "created_at": 1739887373969
+      },
+      "title": "【東京遠征感謝オフ会 開催決定！】⏰16:00〜",
+      "headline": "",
+      "note": "【東京遠征感謝オフ会 開催決定！】\n\nSPARK2026 -秋葉原冬祭- 出演記念＆ライブに来てくれた皆様へ感謝を込めて、特別なオフ会を開催します！✨\n\n🗓12月6日(日)\n⏰16:00 START\n🎫¥1,000\n📍 〒1010047 東京都千代田区内神田3-22-10竹内ビル３０２\n\n🎫🔗\nhttps://colorpuro.base.shop/categories/6512369",
+      "link_url": "",
+      "overview": "",
+      "images": {
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/e891/2026-12-03/0-1796298108680.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/e891/2026-12-03/0-1796298108680.jpg"
+          }
+        ],
+        "overview": []
+      },
+      "videos": [],
+      "status": 1,
+      "color": 4698871,
+      "location_name": "",
+      "location_address": null,
+      "location_access": null,
+      "location_url": null,
+      "location_note": null,
+      "location_lat": null,
+      "location_lon": null,
+      "all_day": true,
+      "start_at": 1796515200000,
+      "end_at": 1796515200000,
+      "start_timezone": "UTC",
+      "end_timezone": "UTC",
+      "recurrences": null,
+      "until_at": 1796601599000,
+      "region_timezone": "Asia/Tokyo",
+      "period_closed": null,
+      "period_note": null,
+      "url": "https://timetr.ee/p/setsuna/3113265004888656346",
+      "attachment": {},
+      "parent_id": "",
+      "publish_at": 1796298109416,
+      "display_updated_at": 1796298109416,
+      "updated_at": 1796298109416,
+      "created_at": 1796298109416,
+      "interest_count": 0,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "永遠のセツナ",
@@ -25282,6 +25410,70 @@
       "display_updated_at": 1796213903957,
       "updated_at": 1796213903958,
       "created_at": 1796213891566,
+      "interest_count": 0,
+      "public_calendar_hashtags": [],
+      "campaign": null,
+      "_group": "永遠のセツナ",
+      "_calendar_id": "setsuna"
+    },
+    {
+      "id": "3113254647902177735",
+      "public_calendar_id": 1000504002,
+      "public_calendar_label": {
+        "label_id": 5,
+        "public_calendar_id": 1000504002,
+        "name": "ライブ",
+        "color": 2171169,
+        "order": 2,
+        "updated_at": 1772261467216,
+        "created_at": 1739887373969
+      },
+      "title": "【残機、半分。 】🎤 10:25〜10:40📸 11:00〜11:50",
+      "headline": "",
+      "note": "【残機、半分。 】\n🗓 12月13日(日)\n\n📍 心斎橋 VARON\n\n⏰ OPEN 08:05 / START 08:20\n🎤 10:25〜10:40\n📸 11:00〜11:50\n\n🎫 優先 ¥2,500 / 一般 ¥2,000（+1D）\n\n🎟 チケ発12/04 19:00〜\nhttps://ticketdive.com/event/ZankiHalf1213\n\n #永遠のセツナLIVE情報",
+      "link_url": "",
+      "overview": "",
+      "images": {
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/cf99/2026-12-03/0-1796296872746.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/cf99/2026-12-03/0-1796296872746.jpg"
+          }
+        ],
+        "overview": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/0977/2026-12-03/0-1796296874186.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/0977/2026-12-03/0-1796296874186.jpg"
+          }
+        ]
+      },
+      "videos": [],
+      "status": 1,
+      "color": 2171169,
+      "location_name": "",
+      "location_address": null,
+      "location_access": null,
+      "location_url": null,
+      "location_note": null,
+      "location_lat": null,
+      "location_lon": null,
+      "all_day": true,
+      "start_at": 1797120000000,
+      "end_at": 1797120000000,
+      "start_timezone": "UTC",
+      "end_timezone": "UTC",
+      "recurrences": null,
+      "until_at": 1797206399000,
+      "region_timezone": "Asia/Tokyo",
+      "period_closed": null,
+      "period_note": null,
+      "url": "https://timetr.ee/p/setsuna/3113254647902177735",
+      "attachment": {},
+      "parent_id": "",
+      "publish_at": 1796296874767,
+      "display_updated_at": 1796296911484,
+      "updated_at": 1796296911503,
+      "created_at": 1796296874783,
       "interest_count": 0,
       "public_calendar_hashtags": [],
       "campaign": null,
@@ -46480,7 +46672,7 @@
       "display_updated_at": 1796220818668,
       "updated_at": 1796220818671,
       "created_at": 1794838694185,
-      "interest_count": 0,
+      "interest_count": 1,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "&youth!",
@@ -66015,7 +66207,7 @@
       "display_updated_at": 1796216400000,
       "updated_at": 1796115841642,
       "created_at": 1796115841642,
-      "interest_count": 0,
+      "interest_count": 1,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "Serenade",
@@ -66035,20 +66227,20 @@
       },
       "title": "【大阪】『未来革命』",
       "headline": "",
-      "note": "🗓12月6日(日)\n『未来革命』\n📍心斎橋VARON\n⏱OPEN 8:00/ START 8:15\n💰優先：2,500\n一般：¥2,000 (+1D)\n🎫https://t-dv.com/MiraiKakumei1206\n➡️〜 12/6 8:15\n\nSerenade①\n🎤10:35〜10:50\n📸11:00〜12:00\n\n※2回出演予定(②出演時間確認中)\n\n🩵お目当て特典🩵\n優先：お目当て券1枚+1P\n一般：1P\n\n#SerenadeLIVE情報",
+      "note": "🗓12月6日(日)\n『未来革命』\n📍心斎橋VARON\n⏱OPEN 8:30/ START 8:45\n💰優先：2,500\n一般：¥2,000 (+1D)\n🎫https://t-dv.com/MiraiKakumei1206\n➡️〜 12/6 8:15\n\nSerenade①\n🎤10:50〜11:05\n📸11:15〜12:15\n\nSerenade②\n🎤16:25〜16:40\n📸16:50〜17:50\n\n🩵お目当て特典🩵\n優先：お目当て券1枚+1P\n一般：1P\n\n#SerenadeLIVE情報",
       "link_url": "",
       "overview": "",
       "images": {
         "cover": [
           {
-            "url": "https://attachments.timetreeapp.com/public_event/00a6/2026-12-01/0-1796114989905.jpg",
-            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/00a6/2026-12-01/0-1796114989905.jpg"
+            "url": "https://attachments.timetreeapp.com/public_event/54bc/2026-12-03/0-1796286854401.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/54bc/2026-12-03/0-1796286854401.jpg"
           }
         ],
         "overview": [
           {
-            "url": "https://attachments.timetreeapp.com/public_event/9d27/2026-12-01/0-1796114998475.jpg",
-            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/9d27/2026-12-01/0-1796114998475.jpg"
+            "url": "https://attachments.timetreeapp.com/public_event/c669/2026-12-03/0-1796286858475.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/c669/2026-12-03/0-1796286858475.jpg"
           }
         ]
       },
@@ -66076,8 +66268,8 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1792800347359,
-      "display_updated_at": 1796114999037,
-      "updated_at": 1796114999039,
+      "display_updated_at": 1796286859083,
+      "updated_at": 1796286859084,
       "created_at": 1792800347368,
       "interest_count": 0,
       "public_calendar_hashtags": [],
@@ -66644,26 +66836,31 @@
       "id": "3106846347066201438",
       "public_calendar_id": 1002727029,
       "public_calendar_label": {
-        "label_id": 1,
+        "label_id": 3,
         "public_calendar_id": 1002727029,
-        "name": "未解禁",
-        "color": 3067015,
-        "order": 2,
-        "updated_at": 1783055743328,
+        "name": "解禁済み",
+        "color": 4698871,
+        "order": 1,
+        "updated_at": 1783055743311,
         "created_at": 1762145257427
       },
-      "title": "【大阪】未解禁",
+      "title": "【大阪】『Radio De STREET FESTA!』",
       "headline": "",
-      "note": "",
+      "note": "🗓12月25日(金)\n『Radio De STREET FESTA!』\n📍SuMiKa\n⏱OPEN 18:30/ START 19:00\n💰¥3,000\n\nなんと！ALONYSさんパーソナリティ回の公開収録にゲスト出演させて頂きます🪄︎︎✨\nミニライブや特典会もあります！\nクリスマス、一緒に過ごしませんか..🎄.*\n\n#SerenadeLIVE情報",
       "link_url": "",
       "overview": "",
       "images": {
-        "cover": [],
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/90ba/2026-12-03/0-1796293748312.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/90ba/2026-12-03/0-1796293748312.jpg"
+          }
+        ],
         "overview": []
       },
       "videos": [],
       "status": 1,
-      "color": 3067015,
+      "color": 4698871,
       "location_name": "",
       "location_address": null,
       "location_access": null,
@@ -66685,8 +66882,8 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1795532945777,
-      "display_updated_at": 1795532945777,
-      "updated_at": 1795532945777,
+      "display_updated_at": 1796293748738,
+      "updated_at": 1796293748739,
       "created_at": 1795532945777,
       "interest_count": 0,
       "public_calendar_hashtags": [],
@@ -72287,7 +72484,7 @@
       "display_updated_at": 1793880817699,
       "updated_at": 1793880817714,
       "created_at": 1792024326645,
-      "interest_count": 3,
+      "interest_count": 2,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "MellBell",
@@ -72912,7 +73109,7 @@
       "display_updated_at": 1795528340180,
       "updated_at": 1795528340184,
       "created_at": 1794215439638,
-      "interest_count": 0,
+      "interest_count": 1,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "MellBell",
@@ -72971,7 +73168,66 @@
       "display_updated_at": 1796250218083,
       "updated_at": 1796250218091,
       "created_at": 1796018588858,
-      "interest_count": 1,
+      "interest_count": 2,
+      "public_calendar_hashtags": [],
+      "campaign": null,
+      "_group": "MellBell",
+      "_calendar_id": "mellbell_0719"
+    },
+    {
+      "id": "3113813667993453092",
+      "public_calendar_id": 1006291040,
+      "public_calendar_label": {
+        "label_id": 8,
+        "public_calendar_id": 1006291040,
+        "name": "",
+        "color": 16482167,
+        "order": 9,
+        "updated_at": 1784985580439,
+        "created_at": 1784303552628
+      },
+      "title": "『アメリカ村で逢いましょう』",
+      "headline": "",
+      "note": "『アメリカ村で逢いましょう』\n\n2026年12月5日(土)\n📍 Live Bar BK\n\n🔔出演 / 17:20-17:40\n📸特典会 / 18:05-19:05\n\n予約 1,500円 / 当日 2,500円 (+1D)\ntiget.net/events/544566\n\nお目当て特典あり🎁⋆*",
+      "link_url": "",
+      "overview": "",
+      "images": {
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/a2d2/2026-12-04/0-1796363514508.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/a2d2/2026-12-04/0-1796363514508.jpg"
+          }
+        ],
+        "overview": []
+      },
+      "videos": [],
+      "status": 1,
+      "color": 16482167,
+      "location_name": "Music&Sound Live Bar BK",
+      "location_address": null,
+      "location_access": null,
+      "location_url": null,
+      "location_note": null,
+      "location_lat": 34.671196,
+      "location_lon": 135.497473,
+      "all_day": true,
+      "start_at": 1796428800000,
+      "end_at": 1796428800000,
+      "start_timezone": "UTC",
+      "end_timezone": "UTC",
+      "recurrences": null,
+      "until_at": 1796515199000,
+      "region_timezone": "Asia/Tokyo",
+      "period_closed": null,
+      "period_note": null,
+      "url": "https://timetr.ee/p/mellbell_0719/3113813667993453092",
+      "attachment": {},
+      "parent_id": "",
+      "publish_at": 1796363515155,
+      "display_updated_at": 1796363515155,
+      "updated_at": 1796363515156,
+      "created_at": 1796363515156,
+      "interest_count": 0,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "MellBell",
@@ -73119,7 +73375,7 @@
       },
       "title": "『DREAMIDOL in梅田BANGBO』",
       "headline": "",
-      "note": "『DREAMIDOL in梅田BANGBOO』\n\n2026年12月12日（土）\n📍梅田BANGBOO\n\n🔔MellBell出演 / 10:00-10:15　\n📸特典会 / 10:20-11:20\n\n一般1900円/優先3000円\n※当日料金＋500円\n\nhttps://ticketdive.com/event/DREAMIDOL_2026_1212\n11月16日22:00～12月12日9:15\n\nお目当て特典あり🎁⋆*",
+      "note": "『DREAMIDOL in梅田BANGBOO』\n\n2026年12月12日（土）\n📍梅田BANGBOO\n\n🔔MellBell出演 / 10:00-10:15　\n📸特典会 / 10:20-11:20\n\n一般1900円/優先3000円\n※当日料金＋500円\n\nhttps://ticketdive.com/event/DREAMIDOL_2026_1212\n\n11月16日22:00～12月12日9:15\n\nお目当て特典あり🎁⋆*",
       "link_url": "",
       "overview": "",
       "images": {
@@ -73160,8 +73416,8 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1791808413535,
-      "display_updated_at": 1795405120962,
-      "updated_at": 1795405120963,
+      "display_updated_at": 1796351225609,
+      "updated_at": 1796351225610,
       "created_at": 1791808413536,
       "interest_count": 1,
       "public_calendar_hashtags": [],
@@ -73181,25 +73437,30 @@
         "updated_at": 1784985580439,
         "created_at": 1784303552628
       },
-      "title": "ライブ予定🎀🔔",
+      "title": "『IDOL CASCADE 〜冬が始まるよSP〜』",
       "headline": "",
-      "note": "",
+      "note": "『IDOL CASCADE 〜冬が始まるよSP〜』\n\n2026年12月12日\n📍上本町ハイハイタウン\n\n🔔MellBell出演 / 17:10-17:30\n📸特典会 / 17:35-18:35\n\n観覧無料\n撮影パス 1000円\n優先 1000円",
       "link_url": "",
       "overview": "",
       "images": {
-        "cover": [],
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/ec57/2026-12-04/0-1796351158288.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/ec57/2026-12-04/0-1796351158288.jpg"
+          }
+        ],
         "overview": []
       },
       "videos": [],
       "status": 1,
       "color": 16482167,
-      "location_name": "",
+      "location_name": "うえほんまちハイハイタウン",
       "location_address": null,
       "location_access": null,
       "location_url": null,
       "location_note": null,
-      "location_lat": null,
-      "location_lon": null,
+      "location_lat": 34.66554,
+      "location_lon": 135.518907,
       "all_day": true,
       "start_at": 1797033600000,
       "end_at": 1797033600000,
@@ -73214,8 +73475,8 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1796096460412,
-      "display_updated_at": 1796096460412,
-      "updated_at": 1796096460412,
+      "display_updated_at": 1796351158954,
+      "updated_at": 1796351158965,
       "created_at": 1796096460412,
       "interest_count": 0,
       "public_calendar_hashtags": [],
@@ -73235,25 +73496,30 @@
         "updated_at": 1784985580439,
         "created_at": 1784303552628
       },
-      "title": "ライブ予定🎀🔔",
+      "title": "『残機、半分。』",
       "headline": "",
-      "note": "",
+      "note": "『残機、半分。』\n\n2026年12月13日(日)\n📍心斎橋 VARON\n\n🔔MellBell 出演 / 9:25-9:40\n📸特典会/ 9:55-10:45\n\n優先 ¥2,500 / 一般 ¥2,000\nt-dv.com/ZankiHalf1213\n→12/04 19:00〜 12/13 08:20\n\nお目当て特典あり🎁⋆*",
       "link_url": "",
       "overview": "",
       "images": {
-        "cover": [],
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/7ec1/2026-12-03/0-1796297822558.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/7ec1/2026-12-03/0-1796297822558.jpg"
+          }
+        ],
         "overview": []
       },
       "videos": [],
       "status": 1,
       "color": 16482167,
-      "location_name": "",
+      "location_name": "心斎橋 VARON",
       "location_address": null,
       "location_access": null,
       "location_url": null,
       "location_note": null,
-      "location_lat": null,
-      "location_lon": null,
+      "location_lat": 34.675477,
+      "location_lon": 135.499605,
       "all_day": true,
       "start_at": 1797120000000,
       "end_at": 1797120000000,
@@ -73268,10 +73534,69 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1792907441427,
-      "display_updated_at": 1792907441427,
-      "updated_at": 1792907441427,
+      "display_updated_at": 1796297823053,
+      "updated_at": 1796297823054,
       "created_at": 1792907441427,
-      "interest_count": 0,
+      "interest_count": 1,
+      "public_calendar_hashtags": [],
+      "campaign": null,
+      "_group": "MellBell",
+      "_calendar_id": "mellbell_0719"
+    },
+    {
+      "id": "3113263386096403404",
+      "public_calendar_id": 1006291040,
+      "public_calendar_label": {
+        "label_id": 8,
+        "public_calendar_id": 1006291040,
+        "name": "",
+        "color": 16482167,
+        "order": 9,
+        "updated_at": 1784985580439,
+        "created_at": 1784303552628
+      },
+      "title": "『アイドル好きで何がわるい』",
+      "headline": "",
+      "note": "『アイドル好きで何がわるい』\n\n2026年12月13日(日)\n📍心斎橋 VARON\n\n🔔MellBell 出演 / 14:35-14:50\n📸特典会/ 15:05-15:55\n\n優先 ¥2,500 / 一般 ¥2,000\nhttps://ticketdive.com/event/IdolSukiNanigaWarui1213\n→12/04 18:00〜 12/13 13:20\n\nお目当て特典あり🎁⋆*",
+      "link_url": "",
+      "overview": "",
+      "images": {
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/3a90/2026-12-03/0-1796297916032.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/3a90/2026-12-03/0-1796297916032.jpg"
+          }
+        ],
+        "overview": []
+      },
+      "videos": [],
+      "status": 1,
+      "color": 16482167,
+      "location_name": "心斎橋 VARON",
+      "location_address": null,
+      "location_access": null,
+      "location_url": null,
+      "location_note": null,
+      "location_lat": 34.675477,
+      "location_lon": 135.499605,
+      "all_day": true,
+      "start_at": 1797120000000,
+      "end_at": 1797120000000,
+      "start_timezone": "UTC",
+      "end_timezone": "UTC",
+      "recurrences": null,
+      "until_at": 1797206399000,
+      "region_timezone": "Asia/Tokyo",
+      "period_closed": null,
+      "period_note": null,
+      "url": "https://timetr.ee/p/mellbell_0719/3113263386096403404",
+      "attachment": {},
+      "parent_id": "",
+      "publish_at": 1796297916441,
+      "display_updated_at": 1796297916441,
+      "updated_at": 1796297916442,
+      "created_at": 1796297916442,
+      "interest_count": 1,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "MellBell",
