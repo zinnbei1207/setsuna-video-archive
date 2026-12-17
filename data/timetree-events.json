@@ -68207,6 +68207,65 @@
       "_calendar_id": "s1220"
     },
     {
+      "id": "3119138031049234341",
+      "public_calendar_id": 1002727029,
+      "public_calendar_label": {
+        "label_id": 3,
+        "public_calendar_id": 1002727029,
+        "name": "解禁済み",
+        "color": 4698871,
+        "order": 1,
+        "updated_at": 1783055743311,
+        "created_at": 1762145257427
+      },
+      "title": "【大阪】『プレデビューから1周年ミニワンマン』",
+      "headline": "",
+      "note": "🗓12月20日(日)\n『プレデビューから1周年ミニワンマン』\n📍Live Bar BK\n⏱OPEN 19:45/ START 20:00\n💰予約：¥1,000\n当日：¥1,500 (+1D)\n🎫https://tiget.net/events/548076\n➡️12/17 20:00〜\n\n🎤20:00〜20:30\n📸20:40〜21:40\n\nSerenadeプレデビューから1周年の夜、一緒に過ごしませんか..🩵\n\n#SerenadeLIVE情報",
+      "link_url": "",
+      "overview": "",
+      "images": {
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/0c3b/2026-12-16/0-1797441293181.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/0c3b/2026-12-16/0-1797441293181.jpg"
+          }
+        ],
+        "overview": []
+      },
+      "videos": [],
+      "status": 1,
+      "color": 4698871,
+      "location_name": "",
+      "location_address": null,
+      "location_access": null,
+      "location_url": null,
+      "location_note": null,
+      "location_lat": null,
+      "location_lon": null,
+      "all_day": true,
+      "start_at": 1797724800000,
+      "end_at": 1797724800000,
+      "start_timezone": "UTC",
+      "end_timezone": "UTC",
+      "recurrences": null,
+      "until_at": 1797811199000,
+      "region_timezone": "Asia/Tokyo",
+      "period_closed": null,
+      "period_note": null,
+      "url": "https://timetr.ee/p/s1220/3119138031049234341",
+      "attachment": {},
+      "parent_id": "",
+      "publish_at": 1797458400000,
+      "display_updated_at": 1797458400000,
+      "updated_at": 1797441293620,
+      "created_at": 1796998228701,
+      "interest_count": 0,
+      "public_calendar_hashtags": [],
+      "campaign": null,
+      "_group": "Serenade",
+      "_calendar_id": "s1220"
+    },
+    {
       "id": "3118159870459237401",
       "public_calendar_id": 1002727029,
       "public_calendar_label": {
@@ -75400,19 +75459,24 @@
         "updated_at": 1784985580439,
         "created_at": 1784303552628
       },
-      "title": "ライブ予定🎀🔔",
+      "title": "『アメリカ村で逢いましょう』",
       "headline": "",
-      "note": "",
+      "note": "『アメリカ村で逢いましょう』\n\n2026年12月19日(土)\n📍Live Bar BK\n\n🔔MellBell 出演 / 17:00-17:20\n📸特典会/ 17:30-18:30\n\n予約 1,500円 / 当日 2,500円 (+1D)\ntiget.net/events/548144\n\nお目当て特典あり🎁⋆*",
       "link_url": "",
       "overview": "",
       "images": {
-        "cover": [],
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/ce73/2026-12-17/0-1797481558740.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/ce73/2026-12-17/0-1797481558740.jpg"
+          }
+        ],
         "overview": []
       },
       "videos": [],
       "status": 1,
       "color": 16482167,
-      "location_name": "",
+      "location_name": "Live Bar BK",
       "location_address": null,
       "location_access": null,
       "location_url": null,
@@ -75433,8 +75497,8 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1796620883919,
-      "display_updated_at": 1796620883919,
-      "updated_at": 1796620883923,
+      "display_updated_at": 1797481559541,
+      "updated_at": 1797481559543,
       "created_at": 1796620883923,
       "interest_count": 3,
       "public_calendar_hashtags": [],
