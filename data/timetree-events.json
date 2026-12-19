@@ -25764,61 +25764,7 @@
       "display_updated_at": 1797509498128,
       "updated_at": 1797509498130,
       "created_at": 1796707218801,
-      "interest_count": 0,
-      "public_calendar_hashtags": [],
-      "campaign": null,
-      "_group": "永遠のセツナ",
-      "_calendar_id": "setsuna"
-    },
-    {
-      "id": "3116696958258580222",
-      "public_calendar_id": 1000504002,
-      "public_calendar_label": {
-        "label_id": 1,
-        "public_calendar_id": 1000504002,
-        "name": "未解禁",
-        "color": 3067015,
-        "order": 1,
-        "updated_at": 1772261423569,
-        "created_at": 1739887373969
-      },
-      "title": "【仮】大阪【未解禁】",
-      "headline": "",
-      "note": "",
-      "link_url": "",
-      "overview": "",
-      "images": {
-        "cover": [],
-        "overview": []
-      },
-      "videos": [],
-      "status": 1,
-      "color": 3067015,
-      "location_name": "",
-      "location_address": null,
-      "location_access": null,
-      "location_url": null,
-      "location_note": null,
-      "location_lat": null,
-      "location_lon": null,
-      "all_day": true,
-      "start_at": 1797638400000,
-      "end_at": 1797638400000,
-      "start_timezone": "UTC",
-      "end_timezone": "UTC",
-      "recurrences": null,
-      "until_at": 1797724799000,
-      "region_timezone": "Asia/Tokyo",
-      "period_closed": null,
-      "period_note": null,
-      "url": "https://timetr.ee/p/setsuna/3116696958258580222",
-      "attachment": {},
-      "parent_id": "",
-      "publish_at": 1796707230139,
-      "display_updated_at": 1796707230139,
-      "updated_at": 1796707230139,
-      "created_at": 1796707230139,
-      "interest_count": 0,
+      "interest_count": 1,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "永遠のセツナ",
@@ -25844,8 +25790,8 @@
       "images": {
         "cover": [
           {
-            "url": "https://attachments.timetreeapp.com/public_event/fa56/2026-12-17/0-1797509791287.jpg",
-            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/fa56/2026-12-17/0-1797509791287.jpg"
+            "url": "https://attachments.timetreeapp.com/public_event/0d8a/2026-12-18/0-1797588493930.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/0d8a/2026-12-18/0-1797588493930.jpg"
           }
         ],
         "overview": []
@@ -25874,8 +25820,8 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1796707242602,
-      "display_updated_at": 1797509828066,
-      "updated_at": 1797509828068,
+      "display_updated_at": 1797588494442,
+      "updated_at": 1797588494447,
       "created_at": 1796707242604,
       "interest_count": 0,
       "public_calendar_hashtags": [],
@@ -47929,7 +47875,7 @@
       "display_updated_at": 1797237492828,
       "updated_at": 1797237492829,
       "created_at": 1797237492829,
-      "interest_count": 0,
+      "interest_count": 1,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "&youth!",
@@ -47983,7 +47929,7 @@
       "display_updated_at": 1797237517463,
       "updated_at": 1797237517464,
       "created_at": 1797237517464,
-      "interest_count": 0,
+      "interest_count": 1,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "&youth!",
@@ -68236,8 +68182,8 @@
       "images": {
         "cover": [
           {
-            "url": "https://attachments.timetreeapp.com/public_event/153f/2026-12-15/0-1797341055852.jpg",
-            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/153f/2026-12-15/0-1797341055852.jpg"
+            "url": "https://attachments.timetreeapp.com/public_event/7bd7/2026-12-18/0-1797602097363.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/7bd7/2026-12-18/0-1797602097363.jpg"
           }
         ],
         "overview": []
@@ -68266,39 +68212,44 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1792800375560,
-      "display_updated_at": 1797341056327,
-      "updated_at": 1797341056328,
+      "display_updated_at": 1797602097810,
+      "updated_at": 1797602097813,
       "created_at": 1792800375567,
-      "interest_count": 0,
+      "interest_count": 1,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "Serenade",
       "_calendar_id": "s1220"
     },
     {
-      "id": "3115682432659609125",
+      "id": "3124433919829202289",
       "public_calendar_id": 1002727029,
       "public_calendar_label": {
-        "label_id": 10,
+        "label_id": 3,
         "public_calendar_id": 1002727029,
-        "name": "ライブ予定(未確定)",
-        "color": 11766748,
-        "order": 3,
-        "updated_at": 1783055743335,
+        "name": "解禁済み",
+        "color": 4698871,
+        "order": 1,
+        "updated_at": 1783055743311,
         "created_at": 1762145257427
       },
-      "title": "【大阪】ライブ予定",
+      "title": "【大阪】『極彩夜行』",
       "headline": "",
-      "note": "",
+      "note": "🗓12月19日(土)\n『極彩夜行』\n📍Live Bar BK\n⏱OPEN 19:00/ START 19:20\n💰予約：¥1,300\n当日：¥2,300（+1D）\n🎫https://tiget.net/events/548582\n\n🎤19:45〜20:10\n📸20:15〜21:15\n\n🩵お目当て特典🩵\nお目当て券1枚+1P\n\n#SerenadeLIVE情報",
       "link_url": "",
       "overview": "",
       "images": {
-        "cover": [],
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/5727/2026-12-18/0-1797629547072.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/5727/2026-12-18/0-1797629547072.jpg"
+          }
+        ],
         "overview": []
       },
       "videos": [],
       "status": 1,
-      "color": 11766748,
+      "color": 4698871,
       "location_name": "",
       "location_address": null,
       "location_access": null,
@@ -68316,13 +68267,13 @@
       "region_timezone": "Asia/Tokyo",
       "period_closed": null,
       "period_note": null,
-      "url": "https://timetr.ee/p/s1220/3115682432659609125",
+      "url": "https://timetr.ee/p/s1220/3124433919829202289",
       "attachment": {},
       "parent_id": "",
-      "publish_at": 1796586289263,
-      "display_updated_at": 1796586289263,
-      "updated_at": 1796586289264,
-      "created_at": 1796586289264,
+      "publish_at": 1797629547831,
+      "display_updated_at": 1797629547831,
+      "updated_at": 1797629547831,
+      "created_at": 1797629547831,
       "interest_count": 0,
       "public_calendar_hashtags": [],
       "campaign": null,
@@ -68392,26 +68343,31 @@
       "id": "3115682544723022903",
       "public_calendar_id": 1002727029,
       "public_calendar_label": {
-        "label_id": 10,
+        "label_id": 3,
         "public_calendar_id": 1002727029,
-        "name": "ライブ予定(未確定)",
-        "color": 11766748,
-        "order": 3,
-        "updated_at": 1783055743335,
+        "name": "解禁済み",
+        "color": 4698871,
+        "order": 1,
+        "updated_at": 1783055743311,
         "created_at": 1762145257427
       },
-      "title": "【大阪】ライブ予定",
+      "title": "【大阪】『アメリカ村で逢いましょう』",
       "headline": "",
-      "note": "",
+      "note": "🗓12月20日(日)\n『アメリカ村で逢いましょう』\n📍Live Bar BK\n⏱OPEN 17:00/ START 17:20\n💰予約：¥1,500\n当日：¥2,500（+1D）\n🎫https://tiget.net/events/548591\n\n🎤17:50〜18:05\n📸18:35〜19:35\n\n🩵お目当て特典🩵\nお目当て券1枚+1P\n\n#SerenadeLIVE情報",
       "link_url": "",
       "overview": "",
       "images": {
-        "cover": [],
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/3c41/2026-12-19/0-1797639369567.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/3c41/2026-12-19/0-1797639369567.jpg"
+          }
+        ],
         "overview": []
       },
       "videos": [],
       "status": 1,
-      "color": 11766748,
+      "color": 4698871,
       "location_name": "",
       "location_address": null,
       "location_access": null,
@@ -68433,8 +68389,8 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1796586302622,
-      "display_updated_at": 1796586302622,
-      "updated_at": 1796586302622,
+      "display_updated_at": 1797639370106,
+      "updated_at": 1797639370108,
       "created_at": 1796586302622,
       "interest_count": 0,
       "public_calendar_hashtags": [],
