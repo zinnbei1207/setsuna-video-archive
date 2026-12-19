@@ -452,3 +452,7 @@ Macで取得済みの `archive_probe_fixed_20261022_021339.zip` の個別レポ�
 ## 2026-12-19 1018sere.MOV 公演確定
 
 本人確認により「ふるまっくす vol.1」／北堀江club vijon に確定。sere09、02_21、円盤化済は維持。
+
+## 2026-12-19 Serenade 6本追加
+
+本人提供フォルダ画像・TimeTree・本人公演指定により6本追加。IMG_4686.MOV：2026-10-24 夜の新世界でライブやりまんねん！／TMDホール、IMG_3660.MOV：2026-10-26 IDOL TRIBE／ドン・キホーテ梅田本店、IMG_3725.MOV：2026-10-31 HALLOWEEN OSAKA IDOL 2部／ナンバーゲート、IMG_3813.MOV：2026-11-07 オトハレFes #83／湊町リバープレイス、IMG_1474.MOV：2026-11-08 Parallel World／Bigtwin Diner SHOVEL、IMG_1478.MOV：2026-11-08 IDOL RIBE／スパワールド。映像種別は暫定、円盤未指定のため空欄。元動画変更なし。
