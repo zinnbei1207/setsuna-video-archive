@@ -9806,5 +9806,23 @@
     "postStatus": "未設定",
     "storage": "",
     "memo": "2026-12-18 ユーザー提示のTimeTree画像と本人確認により日付・イベント・会場・グループを登録。映像種別はライブ映像として暫定登録（映像未確認）。"
+  },
+  {
+    "id": 790,
+    "sourceSheet": "2026年",
+    "sourceNo": 608,
+    "group": "Serenade",
+    "date": "2026-10-18",
+    "filename": "1018sere.MOV",
+    "content": "ライブ映像（公演未確定）",
+    "place": "",
+    "kind": "ライブ映像",
+    "disc": "sere09",
+    "discStatus": "済",
+    "queue": null,
+    "editStatus": "未設定",
+    "postStatus": "未設定",
+    "storage": "",
+    "memo": "2026-12-19 本人確認：撮影日・グループ・ライブ映像。TimeTree同日2公演（スパワールド／北堀江club vijon）のため公演・会場保留。収納場所02_21。"
   }
 ]
