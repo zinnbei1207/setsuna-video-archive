@@ -47839,14 +47839,32 @@
         "updated_at": 1791946210754,
         "created_at": 1748759551166
       },
-      "title": "🎄ライブ🎅(クリスマス衣装)",
+      "title": "🎄スパワールド🎅(クリスマス衣装) 🎤18:50〜19:10📸19:15〜20:15",
       "headline": "",
       "note": "",
       "link_url": "",
       "overview": "",
       "images": {
-        "cover": [],
-        "overview": []
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/fd59/2026-12-20/0-1797772297951.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/fd59/2026-12-20/0-1797772297951.jpg"
+          }
+        ],
+        "overview": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/a2aa/2026-12-20/0-1797772298686.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/a2aa/2026-12-20/0-1797772298686.jpg"
+          },
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/baaf/2026-12-20/0-1797772299510.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/baaf/2026-12-20/0-1797772299510.jpg"
+          },
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/c068/2026-12-20/0-1797772300133.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/c068/2026-12-20/0-1797772300133.jpg"
+          }
+        ]
       },
       "videos": [],
       "status": 1,
@@ -47872,8 +47890,8 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1797237492828,
-      "display_updated_at": 1797237492828,
-      "updated_at": 1797237492829,
+      "display_updated_at": 1797772300662,
+      "updated_at": 1797772300665,
       "created_at": 1797237492829,
       "interest_count": 1,
       "public_calendar_hashtags": [],
@@ -68711,6 +68729,65 @@
       "_calendar_id": "s1220"
     },
     {
+      "id": "3125658088805881471",
+      "public_calendar_id": 1002727029,
+      "public_calendar_label": {
+        "label_id": 5,
+        "public_calendar_id": 1002727029,
+        "name": "その他",
+        "color": 3754411,
+        "order": 4,
+        "updated_at": 1783958191190,
+        "created_at": 1762145257427
+      },
+      "title": "【撮影会】『Serenade冬の撮影会』",
+      "headline": "",
+      "note": "🗓12月26日(土)\n『Serenade冬の撮影会』\n⏱11:30〜\n📍Studio Bluetree\n🎫1枠：¥6,000（1人2枠まで）\n🔗https://colorpuro.base.shop\n➡️12/21 21:00〜\n\n衣装：クリスマス衣装🎄*⋆",
+      "link_url": "",
+      "overview": "",
+      "images": {
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/3fa1/2026-12-20/0-1797775479541.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/3fa1/2026-12-20/0-1797775479541.jpg"
+          }
+        ],
+        "overview": []
+      },
+      "videos": [],
+      "status": 1,
+      "color": 3754411,
+      "location_name": "",
+      "location_address": null,
+      "location_access": null,
+      "location_url": null,
+      "location_note": null,
+      "location_lat": null,
+      "location_lon": null,
+      "all_day": true,
+      "start_at": 1798243200000,
+      "end_at": 1798243200000,
+      "start_timezone": "UTC",
+      "end_timezone": "UTC",
+      "recurrences": null,
+      "until_at": 1798329599000,
+      "region_timezone": "Asia/Tokyo",
+      "period_closed": null,
+      "period_note": null,
+      "url": "https://timetr.ee/p/s1220/3125658088805881471",
+      "attachment": {},
+      "parent_id": "",
+      "publish_at": 1797775480145,
+      "display_updated_at": 1797775480145,
+      "updated_at": 1797775480146,
+      "created_at": 1797775480146,
+      "interest_count": 0,
+      "public_calendar_hashtags": [],
+      "campaign": null,
+      "_group": "Serenade",
+      "_calendar_id": "s1220"
+    },
+    {
       "id": "3093626995814815217",
       "public_calendar_id": 1002727029,
       "public_calendar_label": {
@@ -69014,26 +69091,31 @@
       "id": "3074650982380590500",
       "public_calendar_id": 1002727029,
       "public_calendar_label": {
-        "label_id": 1,
+        "label_id": 3,
         "public_calendar_id": 1002727029,
-        "name": "未解禁",
-        "color": 3067015,
-        "order": 2,
-        "updated_at": 1783055743328,
+        "name": "解禁済み",
+        "color": 4698871,
+        "order": 1,
+        "updated_at": 1783055743311,
         "created_at": 1762145257427
       },
-      "title": "【大阪】未解禁‼️動員重要‼️",
+      "title": "【大阪】❤️『苺咲織叶 生誕＆卒業〜冬のmelody〜』❤️",
       "headline": "",
-      "note": "対バン",
+      "note": "場所・日時・ゲストは後日解禁..❤️\n※こちらのライブは対バンとなります。",
       "link_url": "",
       "overview": "",
       "images": {
-        "cover": [],
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/08a1/2026-12-20/0-1797775414751.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/08a1/2026-12-20/0-1797775414751.jpg"
+          }
+        ],
         "overview": []
       },
       "videos": [],
       "status": 1,
-      "color": 3067015,
+      "color": 4698871,
       "location_name": "",
       "location_address": null,
       "location_access": null,
@@ -69055,8 +69137,8 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1791694959226,
-      "display_updated_at": 1797745749108,
-      "updated_at": 1797745749118,
+      "display_updated_at": 1797775436353,
+      "updated_at": 1797775436357,
       "created_at": 1791694959227,
       "interest_count": 0,
       "public_calendar_hashtags": [],
@@ -75892,7 +75974,7 @@
       "display_updated_at": 1797515153797,
       "updated_at": 1797515153802,
       "created_at": 1797253641911,
-      "interest_count": 0,
+      "interest_count": 1,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "MellBell",
