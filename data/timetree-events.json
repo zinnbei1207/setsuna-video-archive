@@ -47843,7 +47843,7 @@
         "updated_at": 1791946210754,
         "created_at": 1748759551166
       },
-      "title": "🎄スパワールド🎅(クリスマス衣装) 🎤18:50〜19:10📸19:15〜20:15",
+      "title": "🎄スパワールド🎅🎤18:50〜19:10📸19:15〜20:15(クリスマス衣装)",
       "headline": "",
       "note": "",
       "link_url": "",
@@ -47894,8 +47894,8 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1797237492828,
-      "display_updated_at": 1797772300662,
-      "updated_at": 1797772300665,
+      "display_updated_at": 1798023541064,
+      "updated_at": 1798023541067,
       "created_at": 1797237492829,
       "interest_count": 1,
       "public_calendar_hashtags": [],
@@ -47915,13 +47915,18 @@
         "updated_at": 1791946210754,
         "created_at": 1748759551166
       },
-      "title": "🎄ライブ🎅(クリスマス衣装)",
+      "title": "🎄TMDホール🎅 🎤19:30〜19:50📸20:55〜21:55(クリスマス衣装)",
       "headline": "",
       "note": "",
       "link_url": "",
       "overview": "",
       "images": {
-        "cover": [],
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/a8a2/2026-12-23/0-1798023492069.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/a8a2/2026-12-23/0-1798023492069.jpg"
+          }
+        ],
         "overview": []
       },
       "videos": [],
@@ -47948,8 +47953,8 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1797237517463,
-      "display_updated_at": 1797237517463,
-      "updated_at": 1797237517464,
+      "display_updated_at": 1798023492491,
+      "updated_at": 1798023492495,
       "created_at": 1797237517464,
       "interest_count": 1,
       "public_calendar_hashtags": [],
@@ -48377,13 +48382,18 @@
         "updated_at": 1791946210754,
         "created_at": 1748759551166
       },
-      "title": "ライブ",
+      "title": "TMDホール",
       "headline": "",
       "note": "",
-      "link_url": "",
+      "link_url": "https://tiget.net/events/547602",
       "overview": "",
       "images": {
-        "cover": [],
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/866e/2026-12-23/0-1798025050926.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/866e/2026-12-23/0-1798025050926.jpg"
+          }
+        ],
         "overview": []
       },
       "videos": [],
@@ -48407,11 +48417,20 @@
       "period_closed": null,
       "period_note": null,
       "url": "https://timetr.ee/p/andyouthchannel/3123321936865616125",
-      "attachment": {},
+      "attachment": {
+        "ogp": {
+          "crawl_target_url": "https://tiget.net/events/547602",
+          "description": "開催日:2027年01月27日(水) 出演:Serenade ミケネコガールズ ＆youth! ALONYS COZMICぱれーど むげんこんぜ 会場:TMD hall 【ライブ詳細】タイトル：苺咲織叶生誕＆卒業~冬のmelody~場所　　：TMD hall　〒556-0002 大阪府大阪市浪速区恵美須東３丁目４−６３ 4階主催　　：カラフルプロモーション日程　　：2027年1月27日（水）時間　　：OPEN17:20~　/　START17:50料金　　：価格：優先 ¥3,000 / 一般¥1000(+1D)　当日各+1000円　　　　　※ドリンク代別途その他　：スタンディング※一般、優先ともに「整理番号順」となります。※入場に関しましては優先→一般→手売りチケット→当日の順のご案内になります。※チケットの販売状況によっては当日券を販売しない可能性もございます。お早めのご購入をお願い致します。★ チケット販売：TIGET 　　　　　 12月23日（火）20時～【注意事項とご協力のお願い】※スタッフの注意や警告をお聞き頂けない場合、ご退場をお願いすることがございます。その際のチケット代の返金等は出来兼ねますので、ご理解ご了承の程、宜しくお願い致します。※開始時刻、終了時刻が予告なく前後する可能性がございますので、予めご了承ください。※お荷物、貴重品の管理はお客様ご自身での管理をお願い致します。紛失、盗難等に関しまして、一切の責任を負いませんのでご了承下さい。※撮影は各出演者様へご確認ください。",
+          "favicon": "https://d13rtcers002cb.cloudfront.net/assets/apple-touch-icon-afcc8abfa81eed3196d5c3b46f6827e68f9b963f23e9569dbae8068e00d8d305.png",
+          "image": "https://d13rtcers002cb.cloudfront.net/images/44e2ddf2-0266-4f7d-9ac1-fc894fa97b94",
+          "title": "苺咲織叶生誕＆卒業~冬のmelody ~",
+          "url": "https://tiget.net/events/547602"
+        }
+      },
       "parent_id": "",
       "publish_at": 1797496989132,
-      "display_updated_at": 1797496989132,
-      "updated_at": 1797496989132,
+      "display_updated_at": 1798025051339,
+      "updated_at": 1798025051340,
       "created_at": 1797496989132,
       "interest_count": 0,
       "public_calendar_hashtags": [],
@@ -69061,8 +69080,8 @@
       "images": {
         "cover": [
           {
-            "url": "https://attachments.timetreeapp.com/public_event/7910/2026-12-22/0-1797946644598.jpg",
-            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/7910/2026-12-22/0-1797946644598.jpg"
+            "url": "https://attachments.timetreeapp.com/public_event/13e7/2026-12-23/1002727029-1798024582043.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/13e7/2026-12-23/1002727029-1798024582043.jpg"
           }
         ],
         "overview": []
@@ -69091,10 +69110,10 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1791694959226,
-      "display_updated_at": 1797947112215,
-      "updated_at": 1797947112217,
+      "display_updated_at": 1798024582561,
+      "updated_at": 1798024582562,
       "created_at": 1791694959227,
-      "interest_count": 0,
+      "interest_count": 2,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "Serenade",
@@ -75948,7 +75967,7 @@
       },
       "title": "『SONG TRIBE』",
       "headline": "",
-      "note": "『SONG TRIBE』\n\n2026年12月24日(木)\n📍スパワールド\n\n🔔Mell Bell出演/ 18:30-18:50\n📸特典会 / 18:55-19:55\n\n観覧無料\n撮影PASS / 1000円\n前方エリア/ 1000円\n応援ブレスレット/ 1000円",
+      "note": "『SONG TRIBE』\n\n2026年12月24日(木)\n📍スパワールド\n\n🔔Mell Bell出演/ 18:30-18:50\n📸特典会 / 18:55-19:55\n\n観覧無料\n撮影PASS / 1000円\n前方エリア/ 1000円\n応援ブレスレット/ 1000円\n\n🎄クリスマスくじ開催\n🎀クリスマス限定衣装",
       "link_url": "",
       "overview": "",
       "images": {
@@ -75997,10 +76016,10 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1797507443235,
-      "display_updated_at": 1797764617138,
-      "updated_at": 1797764617142,
+      "display_updated_at": 1798017235788,
+      "updated_at": 1798017235789,
       "created_at": 1797507443236,
-      "interest_count": 0,
+      "interest_count": 1,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "MellBell",
@@ -76020,23 +76039,28 @@
       },
       "title": "ライブ予定🎀🔔",
       "headline": "",
-      "note": "",
+      "note": "『THE X'mas PARTY』\n\n2026年12月25日(金)\n📍TMDホール\n\n🔔MellBell 出演 / 18:30-18:50\n📸特典会/ 19:00-20:00\n\n優先 3000円 / 一般 1000円 \n当日各+500円(各+1D)\nt-dv.com/1225xmas\n12/23 22:00~\n\n🎁お目当て特典\n一般/写メ券\n優先/15秒取り放題券\n\n🎄クリスマスくじ開催\n🎀クリスマス限定衣装",
       "link_url": "",
       "overview": "",
       "images": {
-        "cover": [],
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/4ef3/2026-12-23/1006291040-1798017153706.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/4ef3/2026-12-23/1006291040-1798017153706.jpg"
+          }
+        ],
         "overview": []
       },
       "videos": [],
       "status": 1,
       "color": 16482167,
-      "location_name": "",
+      "location_name": "スーパー玉出 新世界",
       "location_address": null,
       "location_access": null,
       "location_url": null,
       "location_note": null,
-      "location_lat": null,
-      "location_lon": null,
+      "location_lat": 34.650804,
+      "location_lon": 135.505515,
       "all_day": true,
       "start_at": 1798156800000,
       "end_at": 1798156800000,
@@ -76051,10 +76075,10 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1797255985136,
-      "display_updated_at": 1797255985136,
-      "updated_at": 1797255985139,
+      "display_updated_at": 1798017217466,
+      "updated_at": 1798017217467,
       "created_at": 1797255985139,
-      "interest_count": 0,
+      "interest_count": 1,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "MellBell",
@@ -76074,20 +76098,20 @@
       },
       "title": "『1日遅れのサンタさん猫パンチ』",
       "headline": "",
-      "note": "『1日遅れのサンタさん猫パンチ』\n\n2026年12月26日(土)\n📍心斎橋KuRaGe\n\n🔔出演 / 12:30-12:50\n📸特典会 / 12:55-13:55\n\n優先3,000(+1D)/一般1,500(+1D)\n当日+500\nlivepocket.jp/e/vayrv\n12月1日　21:00〜\n\n🎁お目当て特典🎁\n一般/写メ券\n優先/15秒取り放題券\n\n🎄限定衣装🎅\n\n💟限定物販💟\nクリスマスくじ🎶",
+      "note": "『1日遅れのサンタさん猫パンチ』\n\n2026年12月26日(土)\n📍心斎橋KuRaGe\n\n🔔出演 / 12:30-12:50\n📸特典会 / 12:55-13:55\n\n優先3,000(+1D)/一般1,500(+1D)\n当日+500\nlivepocket.jp/e/vayrv\n12月1日　21:00〜\n\n🎁お目当て特典🎁\n一般/写メ券\n優先/15秒取り放題券\n\n🎄クリスマスくじ開催\n🎀クリスマス限定衣装",
       "link_url": "",
       "overview": "",
       "images": {
         "cover": [
           {
-            "url": "https://attachments.timetreeapp.com/public_event/02aa/2026-11-29/0-1795914334152.jpg",
-            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/02aa/2026-11-29/0-1795914334152.jpg"
+            "url": "https://attachments.timetreeapp.com/public_event/740b/2026-12-23/1006291040-1798037190585.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/740b/2026-12-23/1006291040-1798037190585.jpg"
           }
         ],
         "overview": [
           {
-            "url": "https://attachments.timetreeapp.com/public_event/4c72/2026-11-29/0-1795914335451.jpg",
-            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/4c72/2026-11-29/0-1795914335451.jpg"
+            "url": "https://attachments.timetreeapp.com/public_event/c255/2026-12-23/1006291040-1798037191674.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/c255/2026-12-23/1006291040-1798037191674.jpg"
           }
         ]
       },
@@ -76115,8 +76139,8 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1794829517920,
-      "display_updated_at": 1797515039088,
-      "updated_at": 1797515039106,
+      "display_updated_at": 1798037192214,
+      "updated_at": 1798037192217,
       "created_at": 1794829517920,
       "interest_count": 5,
       "public_calendar_hashtags": [],
@@ -76138,7 +76162,7 @@
       },
       "title": "『ラーメンEXPO』",
       "headline": "",
-      "note": "『ラーメンEXPO』 \n\n2026年12月27日、29日、30日\n📍 万博記念公園 お祭り広場\n\n🔔出演\n27日 / 14:20-14:40 (14:45-15:45)\n29日、30日 / 11:30-11:50 (11:55-1255)\n\n観覧無料\nramen-expo.com\n\n🎄限定衣装🎅\n\n💟限定物販💟\nクリスマスくじ🎶",
+      "note": "『ラーメンEXPO』 \n\n2026年12月27日、29日、30日\n📍 万博記念公園 お祭り広場\n\n🔔出演\n27日 / 14:20-14:40 (14:45-15:45)\n29日、30日 / 11:30-11:50 (11:55-1255)\n\n観覧無料\nramen-expo.com\n\n🎄クリスマスくじ開催\n🎀クリスマス限定衣装",
       "link_url": "",
       "overview": "",
       "images": {
@@ -76174,8 +76198,8 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1792061844083,
-      "display_updated_at": 1797515066264,
-      "updated_at": 1797515066266,
+      "display_updated_at": 1798017278395,
+      "updated_at": 1798017278400,
       "created_at": 1792061844083,
       "interest_count": 4,
       "public_calendar_hashtags": [],
