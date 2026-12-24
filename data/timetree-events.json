@@ -26087,13 +26087,18 @@
         "updated_at": 1792153400051,
         "created_at": 1739887373969
       },
-      "title": "🎄【仮】大阪【未解禁】",
+      "title": "🎄 【THE x'mas PARTY】🎤18:10~18:30📸18:40~19:40",
       "headline": "",
-      "note": "",
+      "note": "【THE x'mas PARTY】\n🗓️12月25日（金）\n📍 TMDホール \n⏰OPEN 17:40 / START 18:10\n\n🎫優先才ードブル付き 3000円 /一般 1000円/当日各+500円、（+D別） t-dv.com/1225xmas \n（12/23　22:00賑売）\n\n 🎤18:10-18.30 📷並行A / 18:40-19.40\n\n🎄クリスマス限定物販\n🧑‍🎄特別衣装day\n\n#永遠のセツナ",
       "link_url": "",
       "overview": "",
       "images": {
-        "cover": [],
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/aaa9/2026-12-24/1000504002-1798119669185.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/aaa9/2026-12-24/1000504002-1798119669185.jpg"
+          }
+        ],
         "overview": []
       },
       "videos": [],
@@ -26120,8 +26125,8 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1796707307413,
-      "display_updated_at": 1796707317157,
-      "updated_at": 1796707317158,
+      "display_updated_at": 1798119684642,
+      "updated_at": 1798119684644,
       "created_at": 1796707307414,
       "interest_count": 0,
       "public_calendar_hashtags": [],
@@ -48033,14 +48038,32 @@
         "updated_at": 1791946210754,
         "created_at": 1748759551166
       },
-      "title": "🎄ライブ🎅(クリスマス衣装)",
+      "title": "🎄ライブ🎅(クリスマス衣装) 🎤12:20〜12:40📸12:45〜13:45",
       "headline": "",
       "note": "",
       "link_url": "",
       "overview": "",
       "images": {
-        "cover": [],
-        "overview": []
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/7efd/2026-12-24/0-1798112958030.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/7efd/2026-12-24/0-1798112958030.jpg"
+          }
+        ],
+        "overview": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/540e/2026-12-24/0-1798112959677.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/540e/2026-12-24/0-1798112959677.jpg"
+          },
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/19ed/2026-12-24/0-1798112960710.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/19ed/2026-12-24/0-1798112960710.jpg"
+          },
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/0ebe/2026-12-24/0-1798112961433.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/0ebe/2026-12-24/0-1798112961433.jpg"
+          }
+        ]
       },
       "videos": [],
       "status": 1,
@@ -48066,8 +48089,8 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1796409313658,
-      "display_updated_at": 1797237563011,
-      "updated_at": 1797237563011,
+      "display_updated_at": 1798112961946,
+      "updated_at": 1798112961947,
       "created_at": 1796409313659,
       "interest_count": 1,
       "public_calendar_hashtags": [],
@@ -68760,26 +68783,44 @@
       "id": "3093626995814815217",
       "public_calendar_id": 1002727029,
       "public_calendar_label": {
-        "label_id": 1,
+        "label_id": 3,
         "public_calendar_id": 1002727029,
-        "name": "未解禁",
-        "color": 3067015,
-        "order": 2,
-        "updated_at": 1783055743328,
+        "name": "解禁済み",
+        "color": 4698871,
+        "order": 1,
+        "updated_at": 1783055743311,
         "created_at": 1762145257427
       },
-      "title": "【大阪】未解禁",
+      "title": "【大阪】『IDOL TRIBE』",
       "headline": "",
-      "note": "",
+      "note": "🗓12月27日(日)\n『IDOL TRIBE』\n📍スパワールド\n⏱START 11:00\n💰観覧無料！\n前方エリア¥1,000\n撮影PASS ¥1,000\n応援ブレスレット¥1,000\n\n🎤13:00〜13:20\n📸13:25〜14:25\n\n衣装：クリスマス衣装🎄*⋆\n\n#SerenadeLIVE情報",
       "link_url": "",
       "overview": "",
       "images": {
-        "cover": [],
-        "overview": []
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/b36e/2026-12-24/1002727029-1798097677953.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/b36e/2026-12-24/1002727029-1798097677953.jpg"
+          }
+        ],
+        "overview": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/b25e/2026-12-24/1002727029-1798097682356.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/b25e/2026-12-24/1002727029-1798097682356.jpg"
+          },
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/edec/2026-12-24/1002727029-1798097686401.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/edec/2026-12-24/1002727029-1798097686401.jpg"
+          },
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/15a5/2026-12-24/1002727029-1798097688395.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/15a5/2026-12-24/1002727029-1798097688395.jpg"
+          }
+        ]
       },
       "videos": [],
       "status": 1,
-      "color": 3067015,
+      "color": 4698871,
       "location_name": "",
       "location_address": null,
       "location_access": null,
@@ -68800,11 +68841,11 @@
       "url": "https://timetr.ee/p/s1220/3093626995814815217",
       "attachment": {},
       "parent_id": "",
-      "publish_at": 1793957076306,
-      "display_updated_at": 1793957076306,
-      "updated_at": 1793957076308,
+      "publish_at": 1798110000000,
+      "display_updated_at": 1798110000000,
+      "updated_at": 1798097688876,
       "created_at": 1793957076308,
-      "interest_count": 0,
+      "interest_count": 1,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "Serenade",
