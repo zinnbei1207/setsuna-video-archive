@@ -48038,7 +48038,7 @@
         "updated_at": 1791946210754,
         "created_at": 1748759551166
       },
-      "title": "🎄ライブ🎅(クリスマス衣装) 🎤12:20〜12:40📸12:45〜13:45",
+      "title": "🎄スパワールド🎅(クリスマス衣装) 🎤12:20〜12:40📸12:45〜13:45",
       "headline": "",
       "note": "",
       "link_url": "",
@@ -48089,10 +48089,10 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1796409313658,
-      "display_updated_at": 1798112961946,
-      "updated_at": 1798112961947,
+      "display_updated_at": 1798189467240,
+      "updated_at": 1798189467241,
       "created_at": 1796409313659,
-      "interest_count": 1,
+      "interest_count": 2,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "&youth!",
@@ -48275,6 +48275,74 @@
       "updated_at": 1793621774728,
       "created_at": 1793621774728,
       "interest_count": 1,
+      "public_calendar_hashtags": [],
+      "campaign": null,
+      "_group": "&youth!",
+      "_calendar_id": "andyouthchannel"
+    },
+    {
+      "id": "3129126712446509449",
+      "public_calendar_id": 1001305048,
+      "public_calendar_label": {
+        "label_id": 7,
+        "public_calendar_id": 1001305048,
+        "name": "",
+        "color": 15949708,
+        "order": 1,
+        "updated_at": 1791946210754,
+        "created_at": 1748759551166
+      },
+      "title": "TMDhall 🎤19:10〜19:30📸19:35〜20:35",
+      "headline": "",
+      "note": "",
+      "link_url": "https://ticketdive.com/event/TMD110",
+      "overview": "",
+      "images": {
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/5249/2026-12-25/0-1798188971797.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/5249/2026-12-25/0-1798188971797.jpg"
+          }
+        ],
+        "overview": []
+      },
+      "videos": [],
+      "status": 1,
+      "color": 15949708,
+      "location_name": "",
+      "location_address": null,
+      "location_access": null,
+      "location_url": null,
+      "location_note": null,
+      "location_lat": null,
+      "location_lon": null,
+      "all_day": true,
+      "start_at": 1799539200000,
+      "end_at": 1799539200000,
+      "start_timezone": "UTC",
+      "end_timezone": "UTC",
+      "recurrences": null,
+      "until_at": 1799625599000,
+      "region_timezone": "Asia/Tokyo",
+      "period_closed": null,
+      "period_note": null,
+      "url": "https://timetr.ee/p/andyouthchannel/3129126712446509449",
+      "attachment": {
+        "ogp": {
+          "crawl_target_url": "https://ticketdive.com/event/TMD110",
+          "description": "【日付】2027/01/10 【場所】TMDホール 【出演者】fille mimi / caprice / AsteRythm / MeluCharm / #BEMYLOVE / リリシック学園 / ALONYS / 青春シロップ / スイモアマイモン！ / Suzuha. / &youth! / MellBell / NaNiYoRi",
+          "favicon": "https://ticketdive.com/favicon.ico",
+          "image": "https://storage.googleapis.com/ticketdive/ogp.webp",
+          "title": "あなただけの推し現場のチケット｜2027/01/10・TMDホール｜TicketDive",
+          "url": "https://ticketdive.com/event/TMD110"
+        }
+      },
+      "parent_id": "",
+      "publish_at": 1798188972305,
+      "display_updated_at": 1798188972514,
+      "updated_at": 1798188972515,
+      "created_at": 1798188972320,
+      "interest_count": 0,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "&youth!",
@@ -76151,8 +76219,8 @@
         ],
         "overview": [
           {
-            "url": "https://attachments.timetreeapp.com/public_event/c255/2026-12-23/1006291040-1798037191674.jpg",
-            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/c255/2026-12-23/1006291040-1798037191674.jpg"
+            "url": "https://attachments.timetreeapp.com/public_event/56a5/2026-12-25/1006291040-1798202967522.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/56a5/2026-12-25/1006291040-1798202967522.jpg"
           }
         ]
       },
@@ -76180,8 +76248,8 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1794829517920,
-      "display_updated_at": 1798037192214,
-      "updated_at": 1798037192217,
+      "display_updated_at": 1798202968015,
+      "updated_at": 1798202968017,
       "created_at": 1794829517920,
       "interest_count": 5,
       "public_calendar_hashtags": [],
