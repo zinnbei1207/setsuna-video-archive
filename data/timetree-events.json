@@ -48815,7 +48815,7 @@
       "display_updated_at": 1797496928707,
       "updated_at": 1797496928709,
       "created_at": 1797496928709,
-      "interest_count": 0,
+      "interest_count": 1,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "&youth!",
@@ -69483,7 +69483,7 @@
       "display_updated_at": 1798463808547,
       "updated_at": 1798463808549,
       "created_at": 1781326859206,
-      "interest_count": 6,
+      "interest_count": 5,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "Serenade",
@@ -77288,7 +77288,7 @@
       "display_updated_at": 1798435109695,
       "updated_at": 1798435109697,
       "created_at": 1795064435632,
-      "interest_count": 3,
+      "interest_count": 2,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "MellBell",
@@ -77376,7 +77376,7 @@
       },
       "title": "『AIR FES OSAKA 2027 -新春SP-』(動員重要❤️‍🔥)",
       "headline": "",
-      "note": "『AIR FES OSAKA 2027 -新春SP-』\n\n📍なんばHatch\n2027年1月3日(土)\n\nOPEN 10:50 / START 11:20\n\n前方¥5,000 / 一般 ¥2,500(入場時1ドリンク必須) \n t-dv.com/AIRFES20270103\n\n\n🔔MellBellお目当て\n囲み写メ📸\nお正月くじ一回無料🧧\n\n一般 / 写メ券＋1ポイントカード♡\n\n優先 / 15秒取り放題券＋ポイントカード2ポイント♡♡",
+      "note": "『AIR FES OSAKA 2027 -新春SP-』\n\n📍なんばHatch\n2027年1月3日(土)\n\n🔔MellBell 出演 / 16:50-17:05\n📸特典会/ 17:15-18:15\n\n前方¥5,000 / 一般 ¥2,500(入場時1ドリンク必須) \n t-dv.com/AIRFES20270103\n\n\n🔔MellBellお目当て\n囲み写メ📸\nお正月くじ一回無料🧧\n\n一般 / 写メ券＋1ポイントカード♡\n\n優先 / 15秒取り放題券＋ポイントカード2ポイント♡♡",
       "link_url": "",
       "overview": "",
       "images": {
@@ -77386,7 +77386,12 @@
             "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/1926/2026-12-27/1006291040-1798340784560.jpg"
           }
         ],
-        "overview": []
+        "overview": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/ddcb/2026-12-31/1006291040-1798687249349.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/ddcb/2026-12-31/1006291040-1798687249349.jpg"
+          }
+        ]
       },
       "videos": [],
       "status": 1,
@@ -77412,8 +77417,8 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1797603512693,
-      "display_updated_at": 1798439038361,
-      "updated_at": 1798439038375,
+      "display_updated_at": 1798687249854,
+      "updated_at": 1798687249856,
       "created_at": 1797603512694,
       "interest_count": 2,
       "public_calendar_hashtags": [],
@@ -77441,8 +77446,8 @@
       "images": {
         "cover": [
           {
-            "url": "https://attachments.timetreeapp.com/public_event/1168/2026-12-26/1006291040-1798298467535.jpg",
-            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/1168/2026-12-26/1006291040-1798298467535.jpg"
+            "url": "https://attachments.timetreeapp.com/public_event/e2cc/2026-12-30/1006291040-1798642421856.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/e2cc/2026-12-30/1006291040-1798642421856.jpg"
           }
         ],
         "overview": []
@@ -77471,10 +77476,10 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1798298468097,
-      "display_updated_at": 1798298468097,
-      "updated_at": 1798298468098,
+      "display_updated_at": 1798642422699,
+      "updated_at": 1798642422701,
       "created_at": 1798298468098,
-      "interest_count": 0,
+      "interest_count": 1,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "MellBell",
@@ -77533,7 +77538,7 @@
       "display_updated_at": 1798461000000,
       "updated_at": 1798457711941,
       "created_at": 1798457711941,
-      "interest_count": 0,
+      "interest_count": 1,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "MellBell",
@@ -77592,7 +77597,7 @@
       "display_updated_at": 1798444959006,
       "updated_at": 1798444959021,
       "created_at": 1797869353362,
-      "interest_count": 0,
+      "interest_count": 1,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "MellBell",
