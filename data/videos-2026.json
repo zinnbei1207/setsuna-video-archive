@@ -10094,5 +10094,23 @@
     "postStatus": "未設定",
     "storage": "",
     "memo": "2027-01-02 本人提供フォルダ画像・TimeTree照合・本人会場指定。正式ライブ名未確認、映像種別暫定。収納場所02_25。"
+  },
+  {
+    "id": 806,
+    "sourceSheet": "2026年",
+    "sourceNo": 624,
+    "group": "&youth!",
+    "date": "2026-11-28",
+    "filename": "IMG_5246.mov",
+    "content": "時雨優羽生誕祭2026",
+    "place": "西九条BRAND NEW",
+    "kind": "ライブ映像",
+    "disc": "you15",
+    "discStatus": "済",
+    "queue": null,
+    "editStatus": "未設定",
+    "postStatus": "未設定",
+    "storage": "",
+    "memo": "2027-01-02 本人確認：みそかつさん撮影（本人撮影ではない）。撮影日・公演は本人指定とTimeTree照合。映像種別暫定。収納場所02_26。"
   }
 ]
