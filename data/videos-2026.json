@@ -10112,5 +10112,41 @@
     "postStatus": "未設定",
     "storage": "",
     "memo": "2027-01-02 本人確認：みそかつさん撮影（本人撮影ではない）。撮影日・公演は本人指定とTimeTree照合。映像種別暫定。収納場所02_26。"
+  },
+  {
+    "id": 807,
+    "sourceSheet": "2026年",
+    "sourceNo": 625,
+    "group": "&youth!",
+    "date": "2026-10-24",
+    "filename": "IMG_4682.MOV",
+    "content": "ライブ名未確認",
+    "place": "ドン・キホーテ梅田本店",
+    "kind": "ライブ映像",
+    "disc": "you15",
+    "discStatus": "済",
+    "queue": null,
+    "editStatus": "未設定",
+    "postStatus": "未設定",
+    "storage": "",
+    "memo": "2027-01-02 本人提供フォルダ画像・本人会場確認・TimeTree照合。公演名は同日同会場のSerenade公演情報からの候補、正式名未確認。映像種別暫定。収納場所02_26。"
+  },
+  {
+    "id": 808,
+    "sourceSheet": "2026年",
+    "sourceNo": 626,
+    "group": "&youth!",
+    "date": "2026-10-24",
+    "filename": "IMG_4688.MOV",
+    "content": "ライブ名未確認",
+    "place": "TMDホール",
+    "kind": "ライブ映像",
+    "disc": "you15",
+    "discStatus": "済",
+    "queue": null,
+    "editStatus": "未設定",
+    "postStatus": "未設定",
+    "storage": "",
+    "memo": "2027-01-02 本人提供フォルダ画像・本人会場確認・TimeTree照合。公演名は同日同会場のSerenade公演情報からの候補、正式名未確認。映像種別暫定。収納場所02_26。"
   }
 ]
