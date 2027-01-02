@@ -26540,8 +26540,8 @@
       "images": {
         "cover": [
           {
-            "url": "https://attachments.timetreeapp.com/public_event/397f/2026-12-27/1000504002-1798358133210.jpg",
-            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/397f/2026-12-27/1000504002-1798358133210.jpg"
+            "url": "https://attachments.timetreeapp.com/public_event/9356/2027-01-02/1000504002-1798875010426.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/9356/2027-01-02/1000504002-1798875010426.jpg"
           }
         ],
         "overview": []
@@ -26570,8 +26570,8 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1798358133720,
-      "display_updated_at": 1798358785191,
-      "updated_at": 1798358785192,
+      "display_updated_at": 1798875011430,
+      "updated_at": 1798875011432,
       "created_at": 1798358133721,
       "interest_count": 1,
       "public_calendar_hashtags": [],
@@ -26591,9 +26591,9 @@
         "updated_at": 1772261467291,
         "created_at": 1739887373969
       },
-      "title": "🎁【AIR FES OSAKA 2027 -新春SP-】",
+      "title": "🎁【AIR FES OSAKA 2027 -新春SP-】🎤15:45~16:00📸16:10~16:30(※回しの関係で特典会時間短縮されます🙇🏻‍♀️)",
       "headline": "",
-      "note": "【AIR FES OSAKA 2027 -新春SP-】\n\nミブはお休みです。\n\n🗓 1月3日(日)\n📍 なんばHatch\n\nOPEN 10:50 / START 11:20\n\n🎫 前方 ¥5,000 / 一般 ¥2,500\n※入場時1ドリンク必須\n🔗 ticketdive.com/event/AIRFES20…\n\n🎁エターナルスタンプ🎁\n優先▶︎3スタンプ\n一般▶︎2スタンプ\n\n※タイムテーブルは後日解禁‼️\n\n #永遠のセツナLIVE情報",
+      "note": "【AIR FES OSAKA 2027 -新春SP-】\n\nミブはお休みです。\n\n🗓 1月3日(日)\n📍 なんばHatch\n\nOPEN 10:50 / START 11:20\n\n🎫 前方 ¥5,000 / 一般 ¥2,500\n※入場時1ドリンク必須\n🔗 ticketdive.com/event/AIRFES20…\n\n🎁エターナルスタンプ🎁\n優先▶︎3スタンプ\n一般▶︎2スタンプ\n\n🎤15:45~16:00\n📸16:10~16:30(※回しの関係で特典会時間短縮されます🙇🏻‍♀️)\n\n #永遠のセツナLIVE情報",
       "link_url": "",
       "overview": "",
       "images": {
@@ -26629,9 +26629,68 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1798358468187,
-      "display_updated_at": 1798358805601,
-      "updated_at": 1798358805601,
+      "display_updated_at": 1798875746054,
+      "updated_at": 1798875746058,
       "created_at": 1798358468189,
+      "interest_count": 2,
+      "public_calendar_hashtags": [],
+      "campaign": null,
+      "_group": "永遠のセツナ",
+      "_calendar_id": "setsuna"
+    },
+    {
+      "id": "3134883276985666449",
+      "public_calendar_id": 1000504002,
+      "public_calendar_label": {
+        "label_id": 5,
+        "public_calendar_id": 1000504002,
+        "name": "ライブ",
+        "color": 2171169,
+        "order": 2,
+        "updated_at": 1772261467216,
+        "created_at": 1739887373969
+      },
+      "title": "🎁【アイドル好きでなにがわるい】🎤17:00~17:30📸17:40~18:40",
+      "headline": "",
+      "note": "【アイドル好きでなにがわるい】\n\nミブはおやすみです。\n\n🗓 1月3日(日)\n📍ナンバーゲート\n\n🎤17:00-17:30\n📸17:40~18:40\n🎫 優先 ¥2,000 / 一般 ¥1,500\n🔗 ticketdive.com/event/idol0103\n\n🎁エターナルスタンプ🎁\n優先お目当て▶︎2スタンプ\n一般お目当て▶︎1スタンプ\n\n #永遠のセツナLIVE情報",
+      "link_url": "",
+      "overview": "",
+      "images": {
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/bef3/2027-01-02/1000504002-1798875207782.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/bef3/2027-01-02/1000504002-1798875207782.jpg"
+          }
+        ],
+        "overview": []
+      },
+      "videos": [],
+      "status": 1,
+      "color": 2171169,
+      "location_name": "",
+      "location_address": null,
+      "location_access": null,
+      "location_url": null,
+      "location_note": null,
+      "location_lat": null,
+      "location_lon": null,
+      "all_day": true,
+      "start_at": 1798934400000,
+      "end_at": 1798934400000,
+      "start_timezone": "UTC",
+      "end_timezone": "UTC",
+      "recurrences": null,
+      "until_at": 1799020799000,
+      "region_timezone": "Asia/Tokyo",
+      "period_closed": null,
+      "period_note": null,
+      "url": "https://timetr.ee/p/setsuna/3134883276985666449",
+      "attachment": {},
+      "parent_id": "",
+      "publish_at": 1798875208274,
+      "display_updated_at": 1798875767619,
+      "updated_at": 1798875767620,
+      "created_at": 1798875208276,
       "interest_count": 1,
       "public_calendar_hashtags": [],
       "campaign": null,
@@ -26745,6 +26804,60 @@
       "display_updated_at": 1798780568826,
       "updated_at": 1798780568827,
       "created_at": 1798780568827,
+      "interest_count": 0,
+      "public_calendar_hashtags": [],
+      "campaign": null,
+      "_group": "永遠のセツナ",
+      "_calendar_id": "setsuna"
+    },
+    {
+      "id": "3135096745055947535",
+      "public_calendar_id": 1000504002,
+      "public_calendar_label": {
+        "label_id": 6,
+        "public_calendar_id": 1000504002,
+        "name": "重要ライブ",
+        "color": 15153979,
+        "order": 3,
+        "updated_at": 1772261467291,
+        "created_at": 1739887373969
+      },
+      "title": "カラフェス📍gorillaHALLOsaka",
+      "headline": "",
+      "note": "",
+      "link_url": "",
+      "overview": "",
+      "images": {
+        "cover": [],
+        "overview": []
+      },
+      "videos": [],
+      "status": 1,
+      "color": 15153979,
+      "location_name": "",
+      "location_address": null,
+      "location_access": null,
+      "location_url": null,
+      "location_note": null,
+      "location_lat": null,
+      "location_lon": null,
+      "all_day": true,
+      "start_at": 1808611200000,
+      "end_at": 1808611200000,
+      "start_timezone": "UTC",
+      "end_timezone": "UTC",
+      "recurrences": null,
+      "until_at": 1808697599000,
+      "region_timezone": "Asia/Tokyo",
+      "period_closed": null,
+      "period_note": null,
+      "url": "https://timetr.ee/p/setsuna/3135096745055947535",
+      "attachment": {},
+      "parent_id": "",
+      "publish_at": 1798900655651,
+      "display_updated_at": 1798900655651,
+      "updated_at": 1798900655652,
+      "created_at": 1798900655652,
       "interest_count": 0,
       "public_calendar_hashtags": [],
       "campaign": null,
@@ -77430,20 +77543,20 @@
       },
       "title": "『AIR FES OSAKA 2027 -新春SP-』(動員重要❤️‍🔥)",
       "headline": "",
-      "note": "『AIR FES OSAKA 2027 -新春SP-』\n\n📍なんばHatch\n2027年1月3日(土)\n\n🔔MellBell 出演 / 16:50-17:05\n📸特典会/ 17:15-18:15\n\n前方¥5,000 / 一般 ¥2,500(入場時1ドリンク必須) \n t-dv.com/AIRFES20270103\n\n\n🔔MellBellお目当て\n囲み写メ📸\nお正月くじ一回無料🧧\n\n一般 / 写メ券＋1ポイントカード♡\n\n優先 / 15秒取り放題券＋ポイントカード2ポイント♡♡",
+      "note": "『AIR FES OSAKA 2027 -新春SP-』\n\n📍なんばHatch\n2027年1月3日(土)\n\n🔔出演/ 16:20〜16:35\n📸特典会 / 16:45〜17:45\n\n📸延長特典会 / 19:30〜20:20\n📍ナンバゲート5階\n\n\n前方¥5,000 / 一般 ¥2,500(入場時1ドリンク必須) \n t-dv.com/AIRFES20270103\n\n\n🔔MellBellお目当て\n囲み写メ📸\nお正月くじ一回無料🧧\n\n一般 / 写メ券＋1ポイントカード♡\n\n優先 / 15秒取り放題券＋ポイントカード2ポイント♡♡",
       "link_url": "",
       "overview": "",
       "images": {
         "cover": [
           {
-            "url": "https://attachments.timetreeapp.com/public_event/1926/2026-12-27/1006291040-1798340784560.jpg",
-            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/1926/2026-12-27/1006291040-1798340784560.jpg"
+            "url": "https://attachments.timetreeapp.com/public_event/9fc6/2027-01-02/1006291040-1798899300788.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/9fc6/2027-01-02/1006291040-1798899300788.jpg"
           }
         ],
         "overview": [
           {
-            "url": "https://attachments.timetreeapp.com/public_event/ddcb/2026-12-31/1006291040-1798687249349.jpg",
-            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/ddcb/2026-12-31/1006291040-1798687249349.jpg"
+            "url": "https://attachments.timetreeapp.com/public_event/e51b/2027-01-02/1006291040-1798899302483.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/e51b/2027-01-02/1006291040-1798899302483.jpg"
           }
         ]
       },
@@ -77471,8 +77584,8 @@
       "attachment": {},
       "parent_id": "",
       "publish_at": 1797603512693,
-      "display_updated_at": 1798687249854,
-      "updated_at": 1798687249856,
+      "display_updated_at": 1798899303105,
+      "updated_at": 1798899303109,
       "created_at": 1797603512694,
       "interest_count": 2,
       "public_calendar_hashtags": [],
@@ -77819,6 +77932,65 @@
       "updated_at": 1796612287112,
       "created_at": 1784306986200,
       "interest_count": 1,
+      "public_calendar_hashtags": [],
+      "campaign": null,
+      "_group": "MellBell",
+      "_calendar_id": "mellbell_0719"
+    },
+    {
+      "id": "3134956680039727637",
+      "public_calendar_id": 1006291040,
+      "public_calendar_label": {
+        "label_id": 8,
+        "public_calendar_id": 1006291040,
+        "name": "",
+        "color": 16482167,
+        "order": 9,
+        "updated_at": 1784985580439,
+        "created_at": 1784303552628
+      },
+      "title": "『Half Anniversary Live&にゃぅ生誕祭』",
+      "headline": "",
+      "note": "🎀初ワンマンライブ開催決定🎀\n\n『Half Anniversary Live&にゃぅ生誕祭』\n2027年3月7日(日)\n📍TMDホール\n\n🔔詳細は後日発表",
+      "link_url": "",
+      "overview": "",
+      "images": {
+        "cover": [
+          {
+            "url": "https://attachments.timetreeapp.com/public_event/b4f5/2027-01-02/1006291040-1798883958034.jpg",
+            "thumbnail_url": "https://attachments.timetreeapp.com/public_event_s/b4f5/2027-01-02/1006291040-1798883958034.jpg"
+          }
+        ],
+        "overview": []
+      },
+      "videos": [],
+      "status": 1,
+      "color": 16482167,
+      "location_name": "スーパー玉出 新世界",
+      "location_address": null,
+      "location_access": null,
+      "location_url": null,
+      "location_note": null,
+      "location_lat": 34.650804,
+      "location_lon": 135.505515,
+      "all_day": true,
+      "start_at": 1804377600000,
+      "end_at": 1804377600000,
+      "start_timezone": "UTC",
+      "end_timezone": "UTC",
+      "recurrences": null,
+      "until_at": 1804463999000,
+      "region_timezone": "Asia/Tokyo",
+      "period_closed": null,
+      "period_note": null,
+      "url": "https://timetr.ee/p/mellbell_0719/3134956680039727637",
+      "attachment": {},
+      "parent_id": "",
+      "publish_at": 1798883958600,
+      "display_updated_at": 1798883970371,
+      "updated_at": 1798883970374,
+      "created_at": 1798883958602,
+      "interest_count": 0,
       "public_calendar_hashtags": [],
       "campaign": null,
       "_group": "MellBell",
